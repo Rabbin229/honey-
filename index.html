@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pour Murielle - Joyeux Anniversaire ! 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/love.png">
+</head>
+<body>
+    <div class ="page-wrapper">
+
+    <!-- Container Principal -->
+    <div class="container">
+
+        <!-- ========== EN-TÊTE PHOTO ========== -->
+        <header class="hero-section">
+            <div class="photo-frame">
+                <img src="b.jpeg" alt="Murielle, joyeux anniversaire !" id="photo-murielle">
+                <div class="photo-overlay">
+                    <h1 class="main-title">Pour Murielle</h1>
+                    <p class="subtitle">My sunchine 🎊</p>
+                </div>
+                <div class="floating-hearts">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+            <button class="surprise-btn" id="surpriseBtn">
+                <i class="fas fa-gift"></i> Clique pour une surprise
+            </button>
+        </header>
+
+        <!-- ========== DÉDICACE ========== -->
+        <section class="dedicace">
+            <div class="message-card">
+                <div class="card-header">
+                    <i class="fas fa-quote-left quote-left"></i>
+                    <h2>Ma chère Murielle</h2>
+                    <i class="fas fa-quote-right quote-right"></i>
+                </div>
+                <div class="message-text">
+                    <p>Joyeux anniversaire mon amour ! 🎂</p>
+                    <p>En ce <span class="highlight">23 Décembre 2025</span>, je veux te dire à quel point tu es extraordinaire. Tu illumines ma vie par ton sourire, ta douceur et ta force. Chaque instant à tes côtés est un cadeau précieux.</p>
+                    <p>Je te souhaite une journée aussi rayonnante que toi, remplie de rires, de tendresse et de tous les bonheurs que tu mérites. Que cette nouvelle année t'apporte encore plus de réussite et d'épanouissement.</p>
+                    <p>Merci d'être toi, tout simplement. Je t'aime infiniment.</p>
+                    <p class="signature-block">Tendrement,<br><span class="signature">Ange</span></p>
+                </div>
+                <div class="card-footer">
+                    <i class="fas fa-birthday-cake"></i>
+                    <span class="date">Le 23 Décembre 2025</span>
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== QUIZ D'AMOUR ========== -->
+        <section class="quiz-section">
+            <div class="section-title">
+                <h2><i class="fas fa-star"></i> Quiz spécial Murielle <i class="fas fa-star"></i></h2>
+                <p class="section-subtitle">Petit test pour voir si tu te souviens de nos moments</p>
+            </div>
+            
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <div class="quiz-progress">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <div class="quiz-score">
+                        Score: <span id="score">0</span>/5
+                    </div>
+                </div>
+
+                <div class="quiz-content">
+                    <div class="question-container active" id="question1">
+                        <h3 class="question">1. Quel est mon souvenir préféré avec toi ?</h3>
+                        <div class="options">
+                            <button class="option" data-correct="true">Notre première rencontre </button>
+                            <button class="option">Nos soties</button>
+                            <button class="option">Notre dernier balade</button>
+                            <button class="option">Là dernière fois oû on s'est amusé </button>
+                        </div>
+                    </div>
+
+                    <div class="question-container" id="question2">
+                        <h3 class="question">2. Quelle est ma qualité préférée chez toi ?</h3>
+                        <div class="options">
+                            <button class="option">Ton intelligence</button>
+                            <button class="option" data-correct="true">Ton sourire contagieux</button>
+                            <button class="option">Ta détermination</button>
+                            <button class="option">Ta générosité</button>
+                        </div>
+                    </div>
+
+                    <div class="question-container" id="question3">
+                        <h3 class="question">3. Quel est le petit nom que je te donne parfois ?</h3>
+                        <div class="options">
+                            <button class="option" data-correct="true">Ma honey🧧</button>
+                            <button class="option">Mon amour❤️</button>
+                            <button class="option" >Mon rayon de soleil</button>
+                            <button class="option">Ma chérie</button>
+                        </div>
+                    </div>
+
+                    <div class="question-container" id="question4">
+                        <h3 class="question">4. Quelle activité j'aimerais qu'on fasse ensemble bientôt ?</h3>
+                        <div class="options">
+                            <button class="option">Aller au cinéma</button>
+                            <button class="option">Faire du sport</button>
+                            <button class="option" data-correct="true">Voir un coucher de soleil à la plage</button>
+                            <button class="option">Visiter un musée</button>
+                        </div>
+                    </div>
+
+                    <div class="question-container" id="question5">
+                        <h3 class="question">5. Quel est mon souhait pour toi cette année ?</h3>
+                        <div class="options">
+                            <button class="option">Que tu réussisses tous tes projets</button>
+                            <button class="option">Que tu voyages beaucoup</button>
+                            <button class="option" data-correct="true">Que tu sois heureuse chaque jour</button>
+                            <button class="option">Que tu découvres de nouvelles passions</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quiz-controls">
+                    <button class="quiz-btn" id="prevBtn" disabled>
+                        <i class="fas fa-arrow-left"></i> Précédent
+                    </button>
+                    <button class="quiz-btn" id="nextBtn">
+                        Suivant <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="quiz-btn submit-btn" id="submitBtn" style="display: none;">
+                        Voir mon résultat <i class="fas fa-trophy"></i>
+                    </button>
+                </div>
+
+                <div class="quiz-result" id="quizResult">
+                    <!-- Résultat s'affichera ici -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SECTION MUSIQUE ========== -->
+        <section class="musique">
+            <div class="section-title">
+                <h2><i class="fas fa-music"></i> Notre chanson</h2>
+                <p class="section-subtitle">Une mélodie qui me fait penser à toi</p>
+            </div>
+            
+            <div class="music-player">
+                <div class="player-controls">
+                    <button class="player-btn" id="playBtn">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <button class="player-btn" id="pauseBtn">
+                        <i class="fas fa-pause"></i>
+                    </button>
+                    <div class="volume-control">
+                        <i class="fas fa-volume-up"></i>
+                        <input type="range" id="volumeSlider" min="0" max="100" value="50">
+                    </div>
+                </div>
+                
+                <div class="song-info">
+                    <h3 id="songTitle">T'es dans ma zone</h3>
+                    <p id="songArtist">Axel</p>
+                </div>
+                
+                <!-- Intégration YouTube ou audio -->
+                <div class="audio-container">
+                    <audio id="loveSong" controls>
+                        <source src="Axel Merryl_ZONE (Feat Kim)(MP3_160K).mp3" type="audio/mpeg">
+                        Ton navigateur ne supporte pas l'audio.
+                    </audio>
+                    <p class="music-note"><i class="fas fa-heart"></i> Écoute cette chanson en pensant à nous</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GALERIE PHOTOS ========== -->
+        <section class="galerie">
+            <div class="section-title">
+                <h2><i class="fas fa-images"></i> Nos plus beaux souvenirs</h2>
+                <p class="section-subtitle">Quelques moments volés dans le temps</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="Ange&Murie.jpeg" alt="Souvenir 1">
+                    <div class="gallery-overlay">
+                        <p>Notre premier rire</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Murri.jpeg" alt="Souvenir 2">
+                    <div class="gallery-overlay">
+                        <p>Un moment complice</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Murie.jpeg" alt="Souvenir 3">
+                    <div class="gallery-overlay">
+                        <p>Ton sourire lumineux</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="pioun.jpeg" alt="Souvenir 4">
+                    <div class="gallery-overlay">
+                        <p>Un moment complice</p>
+                    </div>
+                </div>
+                
+                
+        
+                 
+            </div>
+            
+            <button class="gallery-btn" id="addMemoryBtn">
+                <i class="fas fa-plus-circle"></i> Ajouter un souvenir
+            </button>
+        </section>
+
+        <!-- ========== FOOTER ========== -->
+        <footer>
+            <div class="footer-content">
+                <div class="love-message">
+                    <p>Créé avec <i class="fas fa-heart pulse"></i> pour mon unique</p>
+                    <p class="footer-quote">"Tu es et seras toujours mon plus beau choix si Dieu le veut"</p>
+                </div>
+                
+                <div class="social-links">
+                    <p class="social-title">Retrouve-moi sur :</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1MQ3cPJexg/" target="_blank" class="social-icon" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/angeavadja?igsh=MTVsbGU3a2VlcjFtZg==" target="_blank" class="social-icon" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/2290157482279" target="_blank" class="social-icon" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="angeavadja@gmail.com" class="social-icon" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    <p class="social-note">Clique et viens me dire ce que tu as pensé ❤️</p>
+                </div>
+                
+                <div class="footer-actions">
+                    <button class="footer-btn" id="loveMessageBtn">
+                        <i class="fas fa-comment-heart"></i> Message secret
+                    </button>
+                    <button class="footer-btn" id="confettiBtn">
+                        <i class="fas fa-birthday-cake"></i> Lancer des confettis
+                    </button>
+                </div>
+                
+                <div class="copyright">
+                    <p>© Fait avec amour pour l'anniversaire de Murielle - 23 décembre 2025</p>
+                    <p class="tech-note">Site codé spécialement pour toi, ma belle</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Canvas pour les confettis -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Modal pour message secret -->
+    <div class="modal" id="secretModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3><i class="fas fa-lock"></i> Message secret pour Murielle</h3>
+            <div class="modal-body">
+                <p>Mon amour, même si ce site est public, ce message n'est que pour toi...</p>
+                <p class="secret-message">"Chaque jour à tes côtés est une bénédiction. Je promets de toujours être là pour toi, de te soutenir et de t'aimer plus fort chaque jour.  Je t'aime."</p>
+                <div class="modal-actions">
+                    <button class="modal-btn" id="saveMessageBtn">
+                        <i class="fas fa-save"></i> Enregistrer ce message
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
